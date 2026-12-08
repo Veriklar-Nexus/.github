@@ -2,10 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/Veriklar-Nexus/.github/main/profile/assets/veriklar-nexus-banner.svg" alt="Veriklar Nexus — Ideas into meaningful ventures" width="100%"/>
 
-<img src="https://img.shields.io/badge/Innovation-Explore%20possibilities-2563EB?style=for-the-badge&labelColor=2563EB" alt="Innovation"/>
-<img src="https://img.shields.io/badge/Entrepreneurship-Turn%20ideas%20into%20ventures-06B6D4?style=for-the-badge&labelColor=06B6D4" alt="Entrepreneurship"/>
-<img src="https://img.shields.io/badge/Venture%20Building-Create%20meaningful%20value-10B981?style=for-the-badge&labelColor=10B981" alt="Venture building"/>
-<img src="https://img.shields.io/badge/Long--term%20Value-Build%20for%20tomorrow-7C3AED?style=for-the-badge&labelColor=7C3AED" alt="Long-term value"/>
+<img src="https://img.shields.io/badge/Innovate-2563EB?style=for-the-badge&labelColor=2563EB" alt="Innovate"/>
+<img src="https://img.shields.io/badge/Explore-06B6D4?style=for-the-badge&labelColor=06B6D4" alt="Explore"/>
+<img src="https://img.shields.io/badge/Build-10B981?style=for-the-badge&labelColor=10B981" alt="Build"/>
+<img src="https://img.shields.io/badge/Grow-7C3AED?style=for-the-badge&labelColor=7C3AED" alt="Grow"/>
 
 </div>
 
