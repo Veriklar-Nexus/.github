@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t">
+<title id="t">Veriklar Nexus brand mark and wordmark</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1265dc"/><stop offset=".5" stop-color="#12bfd3"/><stop offset="1" stop-color="#7654df"/></linearGradient></defs>
+<rect width="1000" height="360" rx="28" fill="#fff"/>
+<g transform="translate(70 45)">
+ <path d="M15 28 L100 210 L188 28 L242 28 L126 270 L76 270 L-40 28Z" fill="url(#g)" transform="translate(42 0)"/>
+ <path d="M102 154 C155 93 214 70 267 80 C233 127 184 158 120 181Z" fill="#7354dd"/>
+ <path d="M88 204 C152 185 206 166 255 126" fill="none" stroke="#16bfd1" stroke-width="12" stroke-linecap="round"/>
+</g>
+<text x="380" y="168" font-family="Arial,Helvetica,sans-serif" font-size="72" font-weight="700" fill="#173b70">Veriklar <tspan fill="#10aeca">Nexus</tspan></text>
+<text x="386" y="220" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="5" fill="#66809c">IDEAS · INNOVATION · VENTURES</text>
+</svg>
