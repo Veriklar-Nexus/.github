@@ -42,7 +42,7 @@ Our visual identity brings together blue for trust, cyan for fresh thinking, gre
 
 ## What we're exploring
 
-### [QuantVex](https://github.com/Veriklar-Nexus/QuantVex)
+### [ARVILO](https://github.com/Veriklar-Nexus/arvilo)
 **Beyond Conversations. Towards Intelligent Work.**
 
 An experimental AI-agent platform under development, exploring a more adaptive way for people and AI to work together.
