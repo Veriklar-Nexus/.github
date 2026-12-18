@@ -47,7 +47,7 @@ Our visual identity brings together blue for trust, cyan for fresh thinking, gre
 
 An experimental AI-agent platform under development, exploring a more adaptive way for people and AI to work together.
 
-[Explore the QuantVex repository →](https://github.com/Veriklar-Nexus/QuantVex)
+[Explore the ARVILO repository →](https://github.com/Veriklar-Nexus/arvilo)
 
 Our work will evolve over time. We will introduce other initiatives here as they mature and are ready to share.
 
